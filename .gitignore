@@ -1,0 +1,29 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sensitive
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Large data
+data/raw/
+data/tmp/
+
+# Model cache (pesados)
+models/
+transformers/
+
+# OS files
+.DS_Store
+Thumbs.db
